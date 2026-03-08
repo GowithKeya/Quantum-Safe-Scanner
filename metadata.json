@@ -1,0 +1,5 @@
+{
+  "name": "Quantum-Safe Scanner",
+  "description": "Software scanner to validate deployment of Quantum proof cipher and create cryptographic bill of material inventory for public facing applications.",
+  "requestFramePermissions": []
+}
